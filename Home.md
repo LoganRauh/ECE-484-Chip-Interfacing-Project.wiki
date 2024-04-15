@@ -30,7 +30,7 @@ https://imgur.com/a/XFMHBfG
 Demo:
 The circuit shown is designed to print a message onto the LCD screen, there is also a potentiometer to adjust the transparency of the LCD
 characters. The USB chip is substituting in for a typical USB cable that comes with Arduino kits. It allows for the code to be uploaded 
-onto the microcontroller.
+onto the microcontroller. This circuit uses C code compatible with Arduino with avr that we've used in this course thus far.
 
 This is a link for demonstrating the chip and circuit working: 
 https://www.youtube.com/shorts/hL3l39_X4xE
