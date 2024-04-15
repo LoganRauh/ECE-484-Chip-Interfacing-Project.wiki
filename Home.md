@@ -13,4 +13,6 @@ After installing the chip I originally used it with a LED Arduino circuit but la
 same circuit as our LCD peripheral lab. The circuit itself is the same excluding the USB chip. Below is two schematics, first is the
 supplied circuit schematic for the LCD circuit given to us for our lab. Second is a drawn schematic for the USB.
 
-![](jpg2pdf%20(8).pdf)
+https://imgur.com/a/6diF6jA
+
+https://imgur.com/a/XFMHBfG
