@@ -1,4 +1,4 @@
-ECE 484 Project 1 - Chip Interfacing WIKI
+### ECE 484 Project 1 - Chip Interfacing WIKI
 
 Intro:
 For this project I had to select a chip and interface with it depending on what online resources I was able to find for the component. 
