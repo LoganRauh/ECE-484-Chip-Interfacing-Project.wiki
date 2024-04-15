@@ -33,6 +33,5 @@ characters. The USB chip is substituting in for a typical USB cable that comes w
 onto the microcontroller.
 
 Below is a link for demonstrating the circuit working:
-
 https://www.youtube.com/shorts/hL3l39_X4xE
 
