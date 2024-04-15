@@ -32,6 +32,7 @@ The circuit shown is designed to print a message onto the LCD screen, there is a
 characters. The USB chip is substituting in for a typical USB cable that comes with Arduino kits. It allows for the code to be uploaded 
 onto the microcontroller.
 
-Below is a link for demonstrating the circuit working.
+Below is a link for demonstrating the circuit working:
+
 https://www.youtube.com/shorts/hL3l39_X4xE
 
