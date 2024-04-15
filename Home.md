@@ -6,8 +6,7 @@ I was able to find general datasheets for various USB chips so I interfaced by u
 
 USB Chip:
 I initially purchased and presented on the USB chip cp2102 2.0, this ended up being a difficult product to use as the drivers available 
-weren't compatible with my device. I later purchased and successfully used a USB chip SHU09C. This product had a specific link to the
-compatible drivers on the package.
+weren't compatible with my device, so it couldn't transmit data from my laptop to the microcontroller. I later purchased and successfully used a USB chip SHU09C. This product had a specific link to the compatible drivers on the package.
 
 USB Chip software:
 
